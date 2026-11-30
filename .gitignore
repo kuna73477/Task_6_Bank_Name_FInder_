@@ -1,0 +1,10 @@
+# Java build output
+out/
+*.class
+
+# IntelliJ local settings
+.idea/
+*.iml
+
+# macOS
+.DS_Store
